@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-ivory: #faf6f0;
+  --color-cream: #f4ece1;
+  --color-blush: #f3e0dd;
+  --color-rose: #b87b77;
+  --color-rose-deep: #945955;
+  --color-champagne: #e6d7c5;
+  --color-espresso: #3a2b24;
+  --color-cocoa: #6c574d;
+  --color-taupe: #8d7568;
+}
+
+:root {
+  --bg-ivory: #faf6f0;
+  --bg-cream: #f4ece1;
+  --bg-blush: #f3e0dd;
+  --accent-rose: #b87b77;
+  --accent-rose-deep: #945955;
+  --champagne: #e6d7c5;
+  --ink-primary: #3a2b24;
+  --ink-muted: #6c574d;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-ivory);
+  color: var(--ink-primary);
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
+}
+
+/* Subtle luxury scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f4ece1;
+}
+::-webkit-scrollbar-thumb {
+  background: #d3c0ae;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b87b77;
+}
+
+@keyframes fadeUpSoft {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUpSoft 0.6s ease-out both;
+}

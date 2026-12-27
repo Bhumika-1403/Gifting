@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/tell-us-your-idea/layout,_N_T_/tell-us-your-idea/page,_N_T_/tell-us-your-idea"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/b9562d6647b816a43f0a3bbd08bea65c75e2d092c2d2b7ca5514df596f9f77ee/$/tell-us-your-idea",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/tell-us-your-idea/page"
+    },
+    "isFallback": false
+  }
+}
